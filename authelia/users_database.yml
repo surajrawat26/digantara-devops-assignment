@@ -1,0 +1,17 @@
+users:
+  admin:
+    disabled: false
+    displayname: "Admin User"
+    password: "$argon2id$v=19$m=65536,t=3,p=4$WL3WXtFu4pz2GRFF5IRQbQ$daYFszJUA38DgjghzdeaaxVGAnFi7BRoD7uHpWIlij8"
+    email: admin@localhost.com
+    groups:
+      - admins
+      - dev
+
+  user:
+    disabled: false
+    displayname: "Regular User"
+    password: "$argon2id$v=19$m=65536,t=3,p=4$WL3WXtFu4pz2GRFF5IRQbQ$daYFszJUA38DgjghzdeaaxVGAnFi7BRoD7uHpWIlij8"
+    email: user@localhost.com
+    groups:
+      - dev
